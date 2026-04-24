@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Virtual environment
+venv/
+.env
+.venv
+
+# Outputs & test artifacts
+output/
+test_output/
+*.mp4
+*.mkv
+*.webm
+*.srt
+*.vtt
+
+# macOS
+.DS_Store
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
